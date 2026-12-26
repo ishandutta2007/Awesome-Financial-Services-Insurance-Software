@@ -1,46 +1,44 @@
-# Awesome-Financial-Services-Insurance-Software
+![Awesome Financial Services & Insurance Software Banner](assets/banner.svg)
 
-## Top Financial Services & Insurance Software Ecosystem
+<p align="left">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <img src="https://img.shields.io/badge/FinTech-Core%20Banking-00d2ff?style=flat-square" alt="FinTech Core Banking" />
+  <img src="https://img.shields.io/badge/InsurTech-PAS%20%26%20Claims-38ef7d?style=flat-square" alt="InsurTech PAS and Claims" />
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# 🏦 Awesome Financial Services & Insurance Software
 
+**Curated Directory of Enterprise SaaS Platforms & Open-Source GitHub Projects for Core Banking, Insurance Policy Administration (PAS), Loan Origination (LOS), Programmable Ledgers, Actuarial Modeling & ISO 20022 Payment Rails**
 
-**Curated List of SaaS/Commercial Products & Open-Source GitHub Projects**  
+*Last updated: December 2026*
 
-*Focused on Cloud Core Banking & Lending Engines, Insurance Policy Administration & Claims Management (PAS), Digital Loan Origination (LOS), Programmable Financial Ledgers, Actuarial/Quant Pricing & ISO 20022 Payment Rails*  
+This repository tracks leading **SaaS/commercial platforms** and **open-source GitHub projects** powering **Financial Services, FinTech, and InsurTech** ecosystems. Whether you are building a neobank, modernizing a Tier-1 core banking ledger, launching a Property & Casualty (P&C) or Life insurance carrier, or implementing ISO 20022 payment clearing and AML/KYC compliance, this guide covers the full stack—from deposit accounts, loan amortization, and underwriting rules to claims adjudication and double-entry accounting.
 
-**Last updated: December 2026**
+---
 
+## 📑 Table of Contents
 
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS / Hosted Platforms](#️-saas--hosted-platforms)
+- [💻 Open-Source GitHub Projects](#-open-source-github-projects)
+- [⭐ Star History](#-star-history)
+- [☕ Support](#-support)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#️-disclaimer)
 
-This repository tracks notable **SaaS/commercial platforms** and **open-source projects** for **Financial Services & Insurance Software**. These core banking platforms, insurance policy administration systems (PAS), loan origination engines, and programmable ledgers power retail/commercial banks, neobanks, credit unions, microfinance institutions, and Property & Casualty (P&C) / Life insurers—managing deposit accounts, loan amortization schedules, underwriting rules, insurance policy lifecycles, claims adjudication, and ISO 20022 payment clearing.
+---
 
+## 📊 Sector Overview & Market Dynamics
 
+The global **Financial Services & Insurance Software** market is estimated at **$150B–$180B+ annually** (spanning core banking, insurance policy/claims administration, lending, and payment infrastructure) and is projected to grow at a **9%–12% CAGR** through 2030 as institutions migrate off legacy mainframes to cloud-native, API-first architectures.
 
-**Examples** include SAP Fioneer, Guidewire InsuranceSuite, Duck Creek Technologies, Temenos, Mambu, nCino, Thought Machine (Vault Core), Fiserv (Finxact / DNA), FIS (Modern Banking Platform), and Blend (the category leaders). 
+The sector is **moderately concentrated at the enterprise tier**—dominated by a handful of incumbents (Fiserv, FIS, Guidewire, Temenos) due to high switching costs and strict regulatory compliance—yet **increasingly fragmented at the modular and open-source layers**, where composable ledgers, specialized underwriting engines, and developer-first FinTech/InsurTech tools compete on agility and speed-to-market.
 
+---
 
-
-**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, flagship open-source core banking & loan management suites (Apache Fineract, Mifos X, Mojaloop, Frappe Lending, Odoo Financial Services), open-source insurance policy & claims administration systems (OpenCBS, OpenUnderwriter / Open Insurance, Frappe/ERPNext Insurance customizations), programmable double-entry ledgers & payment rails (TigerBeetle, Formance Ledger, Blnk, Hyperswitch, Moov ISO 20022), and actuarial/underwriting engines (lifelib, QuantLib, GoRules ZEN) — ideal for banking/insurance architects, FinTech/InsurTech founders, core-systems engineers, and actuarial developers.
-
-
-
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-
-
-## Table of Contents
-
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
+## ☁️ SaaS / Hosted Platforms
 
 | Platform | Description | Company Size (Revenue / Valuation) | Starting Price | Free Tier / Trial Limits |
 | :--- | :--- | :--- | :--- | :--- |
@@ -55,112 +53,107 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[SAP Fioneer](https://sapfioneer.com)** | Cloud-native financial services software spun out of SAP delivering core banking, insurance policy/claims management, lending, and regulatory finance solutions on SAP BTP. | ~$250M–$500M Est. Annual Revenue (Private JV) | Enterprise custom quote based on modules, AUM/transactions & SAP BTP deployment (typically $100K+/yr) | No public free trial; guided PoC & scoping call via sales |
 | **[Blend](https://blend.com)** | Cloud digital banking and consumer lending origination platform streamlining mortgage, home equity, auto loan, and deposit account applications with automated income/asset verification. | ~$150M–$160M Market Cap (~$130M TTM Revenue) | Enterprise custom quote based on loan volume & modules (typically $50K+/yr) | No public free trial; scheduled demo & PoC via sales |
 
+---
 
+## 💻 Open-Source GitHub Projects
 
-## Open-Source GitHub Projects
+Sorted by GitHub stars (descending). Click any star badge to view its stargazers.
 
-
-
-- **[Apache Fineract (`apache/fineract`)](https://github.com)**  
-
-  Flagship Apache Foundation open-source Core Banking System written in Java—providing multi-currency savings/deposit accounts, flexible loan origination & amortization schedules, teller management, maker-checker approvals, and double-entry General Ledger accounting.
-
-
-
-- **[Mifos X (`openMF/web-app` & `openMF/community-app`)](https://github.com)**  
-
-  Comprehensive open-source digital financial services platform built atop Apache Fineract offering modern web and Android/iOS client apps for banks, credit unions, and microfinance institutions.
-
-
-
-- **[TigerBeetle (`tigerbeetle/tigerbeetle`)](https://github.com)**  
-
-  Mission-critical, strictly serializable open-source distributed financial accounting database written in Zig—engineered as a deterministic, high-throughput core ledger for clearing, settlement, and atomic two-phase transfers.
-
-
-
-- **[Formance Ledger (`formancehq/ledger` & Formance Stack)](https://github.com)**  
-
-  Modern, programmable open-source double-entry ledger written in Go featuring the Numscript DSL—serving as an open-source Thought Machine / Mambu ledger alternative for wallets, lending, and payment routing.
-
-
-
-- **[Blnk (`jerry-enebeli/blnk`)](https://github.com)**  
-
-  Developer-first open-source financial ledger engine written in Go providing double-entry accounting, multi-currency customer balances, overdraft controls, and automated statement reconciliation.
-
-
-
-- **[Frappe Lending (`frappe/lending`) & ERPNext (`frappe/erpnext`)](https://github.com)**  
-
-  Full-featured open-source Loan Origination and Loan Management System (nCino/Blend alternative) integrated with ERPNext accounting—covering loan applications, credit underwriting, collateral/security pledges, EMI schedules, and NPA tracking.
-
-
-
-- **[OpenCBS (`opencbs` / OpenCBS Cloud Community)](https://github.com)**  
-
-  Open-source core banking and loan management system supporting client onboarding, customizable loan products, repayment schedules, teller operations, and accounting exports.
-
-
-
-- **[Mojaloop (`mojaloop/mojaloop`)](https://github.com)**  
-
-  Linux Foundation open-source reference architecture for interoperable real-time instant payment switches connecting banks, mobile money providers, and FinTechs at national scale.
-
-
-
-- **[OpenUnderwriter / Open Insurance (`openunderwriter` / `InsurTech` Open Policy Engines)](https://github.com)**  
-
-  Open-source Java/web insurance Policy Administration System (PAS) supporting quote-to-bind workflows, policy endorsements, renewals, billing schedules, and claims lifecycle management (Guidewire/Duck Creek alternative).
-
-
-
-- **[lifelib (`lifelib-dev/lifelib`) & `actuarial` Python Ecosystem](https://github.com)**  
-
-  Leading open-source actuarial modeling library in Python (FIS Prophet / Moody's AXIS alternative) implementing life insurance cash-flow projections, IFRS 17 / Solvency II valuation models, and mortality tables.
-
-
-
-- **[QuantLib (`lballabio/QuantLib`) & OpenGamma Strata (`OpenGamma/Strata`)](https://github.com)**  
-
-  Industry-standard open-source C++ and Java quantitative finance libraries for fixed-income/loan pricing, yield curves, derivatives valuation, and institutional asset-liability risk.
-
-
-
-- **[GoRules ZEN Engine (`gorules/zen`)](https://github.com)**  
-
-  Ultra-fast open-source business rules engine written in Rust empowering banking credit committees and insurance actuaries to author and execute underwriting decision tables, rate tariffs, and eligibility rules in sub-milliseconds.
-
-
-
-- **[Hyperswitch (`juspay/hyperswitch`)](https://github.com)**  
-
-  Modular open-source payment orchestration switch written in Rust providing unified multi-processor checkout, smart routing, vaulting, refunds, and dispute management for financial institutions.
-
-
-
-- **[Moov ISO 20022 (`moov-io/iso20022`), Moov ACH (`moov-io/ach`) & Moov Watchman (`moov-io/watchman`)](https://github.com)**  
-
-  Industry-standard open-source Go libraries and microservices implementing ISO 20022 (`pain.001` / `pacs.008` / `camt.053`) banking messages, NACHA ACH clearing, and real-time OFAC sanctions screening.
-
-
-
-- **[OpenSanctions (`opensanctions/opensanctions`)](https://github.com)**  
-
-  Comprehensive open-source AML/KYC sanctions and Politically Exposed Persons (PEP) intelligence database aggregating global watchlists and corporate registries for customer/policyholder onboarding.
-
-
-
-- **[Odoo Community Edition (`odoo/odoo` - Financial Services, CRM & Accounting)](https://github.com)**  
-
+- **[Odoo Community Edition (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Modular open-source business suite adaptable for insurance brokerages, wealth advisors, and financial services firms managing client portfolios, policy renewals, commissions, and double-entry accounting.
 
+- **[Hyperswitch (`juspay/hyperswitch`)](https://github.com/juspay/hyperswitch)** [![GitHub stars](https://img.shields.io/github/stars/juspay/hyperswitch?style=social&color=white)](https://github.com/juspay/hyperswitch/stargazers)  
+  Modular open-source payment orchestration switch written in Rust providing unified multi-processor checkout, smart routing, vaulting, refunds, and dispute management for financial institutions.
 
+- **[Firefly III (`firefly-iii/firefly-iii`)](https://github.com/firefly-iii/firefly-iii)** [![GitHub stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers)  
+  Self-hosted open-source personal & small-business financial manager with double-entry bookkeeping, multi-currency accounts, budgets, and automated rule-based transaction categorization.
 
-- **[Formbricks (`formbricks/formbricks`) & Documenso (`documenso/documenso`)](https://github.com)**  
+- **[Temporal (`temporalio/temporal`)](https://github.com/temporalio/temporal)** [![GitHub stars](https://img.shields.io/github/stars/temporalio/temporal?style=social&color=white)](https://github.com/temporalio/temporal/stargazers)  
+  Durable execution platform widely used by FinTechs and insurers to orchestrate long-running loan origination workflows, payment sagas, and claims adjudication pipelines.
 
-  Open-source conditional intake forms and legally binding e-signature platforms powering Blend-style digital loan applications, insurance First Notice of Loss (FNOL) claims portals, and signed policy agreements.
+- **[TigerBeetle (`tigerbeetle/tigerbeetle`)](https://github.com/tigerbeetle/tigerbeetle)** [![GitHub stars](https://img.shields.io/github/stars/tigerbeetle/tigerbeetle?style=social&color=white)](https://github.com/tigerbeetle/tigerbeetle/stargazers)  
+  Mission-critical, strictly serializable open-source distributed financial accounting database written in Zig—engineered as a deterministic, high-throughput core ledger for clearing, settlement, and atomic two-phase transfers.
 
+- **[Documenso (`documenso/documenso`)](https://github.com/documenso/documenso)** [![GitHub stars](https://img.shields.io/github/stars/documenso/documenso?style=social&color=white)](https://github.com/documenso/documenso/stargazers)  
+  Open-source legally binding e-signature platform powering digital loan agreements, insurance policy bind confirmations, and compliance sign-offs.
 
+- **[Formbricks (`formbricks/formbricks`)](https://github.com/formbricks/formbricks)** [![GitHub stars](https://img.shields.io/github/stars/formbricks/formbricks?style=social&color=white)](https://github.com/formbricks/formbricks/stargazers)  
+  Open-source conditional intake forms and survey platform powering Blend-style digital loan applications and insurance First Notice of Loss (FNOL) claims portals.
 
-- **[Temporal (`temporalio/temporal`)](https://github.com)**
+- **[Akaunting (`akaunting/akaunting`)](https://github.com/akaunting/akaunting)** [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
+  Free, open-source online accounting software for small businesses and financial advisors featuring invoicing, expense tracking, double-entry accounting, and multi-currency support.
+
+- **[Ghostfolio (`ghostfolio/ghostfolio`)](https://github.com/ghostfolio/ghostfolio)** [![GitHub stars](https://img.shields.io/github/stars/ghostfolio/ghostfolio?style=social&color=white)](https://github.com/ghostfolio/ghostfolio/stargazers)  
+  Open-source wealth management and portfolio tracking software for stocks, ETFs, and crypto assets with net-worth analytics and asset allocation insights.
+
+- **[QuantLib (`lballabio/QuantLib`)](https://github.com/lballabio/QuantLib)** [![GitHub stars](https://img.shields.io/github/stars/lballabio/QuantLib?style=social&color=white)](https://github.com/lballabio/QuantLib/stargazers)  
+  Industry-standard open-source C++ quantitative finance library for fixed-income/loan pricing, yield curves, derivatives valuation, and institutional asset-liability risk.
+
+- **[Kill Bill (`killbill/killbill`)](https://github.com/killbill/killbill)** [![GitHub stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers)  
+  Open-source subscription billing and payments platform built in Java, ideal for recurring insurance premium billing, usage-based FinTech fees, and invoicing.
+
+- **[Apache Fineract (`apache/fineract`)](https://github.com/apache/fineract)** [![GitHub stars](https://img.shields.io/github/stars/apache/fineract?style=social&color=white)](https://github.com/apache/fineract/stargazers)  
+  Flagship Apache Foundation open-source Core Banking System written in Java—providing multi-currency savings/deposit accounts, flexible loan origination & amortization schedules, teller management, maker-checker approvals, and double-entry General Ledger accounting.
+
+- **[GoRules ZEN Engine (`gorules/zen`)](https://github.com/gorules/zen)** [![GitHub stars](https://img.shields.io/github/stars/gorules/zen?style=social&color=white)](https://github.com/gorules/zen/stargazers)  
+  Ultra-fast open-source business rules engine written in Rust empowering banking credit committees and insurance actuaries to author and execute underwriting decision tables, rate tariffs, and eligibility rules in sub-milliseconds.
+
+- **[Formance Ledger (`formancehq/ledger`)](https://github.com/formancehq/ledger)** [![GitHub stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers)  
+  Modern, programmable open-source double-entry ledger written in Go featuring the Numscript DSL—serving as an open-source Thought Machine / Mambu ledger alternative for wallets, lending, and payment routing.
+
+- **[OpenGamma Strata (`OpenGamma/Strata`)](https://github.com/OpenGamma/Strata)** [![GitHub stars](https://img.shields.io/github/stars/OpenGamma/Strata?style=social&color=white)](https://github.com/OpenGamma/Strata/stargazers)  
+  Open-source Java analytics and market risk library for fixed-income, interest rate derivatives, and institutional risk management.
+
+- **[OpenSanctions (`opensanctions/opensanctions`)](https://github.com/opensanctions/opensanctions)** [![GitHub stars](https://img.shields.io/github/stars/opensanctions/opensanctions?style=social&color=white)](https://github.com/opensanctions/opensanctions/stargazers)  
+  Comprehensive open-source AML/KYC sanctions and Politically Exposed Persons (PEP) intelligence database aggregating global watchlists and corporate registries for customer/policyholder onboarding.
+
+- **[Moov ACH (`moov-io/ach`)](https://github.com/moov-io/ach)** [![GitHub stars](https://img.shields.io/github/stars/moov-io/ach?style=social&color=white)](https://github.com/moov-io/ach/stargazers)  
+  Industry-standard open-source Go library and microservice for reading, writing, and validating NACHA ACH clearing files.
+
+- **[Mifos X (`openMF/web-app`)](https://github.com/openMF/web-app)** [![GitHub stars](https://img.shields.io/github/stars/openMF/web-app?style=social&color=white)](https://github.com/openMF/web-app/stargazers)  
+  Comprehensive open-source digital financial services web platform built atop Apache Fineract for banks, credit unions, and microfinance institutions.
+
+- **[Frappe Lending (`frappe/lending`)](https://github.com/frappe/lending)** [![GitHub stars](https://img.shields.io/github/stars/frappe/lending?style=social&color=white)](https://github.com/frappe/lending/stargazers)  
+  Full-featured open-source Loan Origination and Loan Management System (nCino/Blend alternative) integrated with ERPNext accounting—covering loan applications, credit underwriting, collateral/security pledges, EMI schedules, and NPA tracking.
+
+- **[Mojaloop (`mojaloop/mojaloop`)](https://github.com/mojaloop/mojaloop)** [![GitHub stars](https://img.shields.io/github/stars/mojaloop/mojaloop?style=social&color=white)](https://github.com/mojaloop/mojaloop/stargazers)  
+  Linux Foundation open-source reference architecture for interoperable real-time instant payment switches connecting banks, mobile money providers, and FinTechs at national scale.
+
+- **[lifelib (`lifelib-dev/lifelib`)](https://github.com/lifelib-dev/lifelib)** [![GitHub stars](https://img.shields.io/github/stars/lifelib-dev/lifelib?style=social&color=white)](https://github.com/lifelib-dev/lifelib/stargazers)  
+  Leading open-source actuarial modeling library in Python (FIS Prophet / Moody's AXIS alternative) implementing life insurance cash-flow projections, IFRS 17 / Solvency II valuation models, and mortality tables.
+
+- **[Moov ISO 20022 (`moov-io/iso20022`)](https://github.com/moov-io/iso20022)** [![GitHub stars](https://img.shields.io/github/stars/moov-io/iso20022?style=social&color=white)](https://github.com/moov-io/iso20022/stargazers)  
+  Open-source Go library implementing ISO 20022 (`pain.001` / `pacs.008` / `camt.053`) banking and payment messaging standards.
+
+- **[Blnk (`jerry-enebeli/blnk`)](https://github.com/jerry-enebeli/blnk)** [![GitHub stars](https://img.shields.io/github/stars/jerry-enebeli/blnk?style=social&color=white)](https://github.com/jerry-enebeli/blnk/stargazers)  
+  Developer-first open-source financial ledger engine written in Go providing double-entry accounting, multi-currency customer balances, overdraft controls, and automated statement reconciliation.
+
+---
+
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Financial-Services-Insurance-Software&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Financial-Services-Insurance-Software&type=date&legend=top-left)
+
+---
+
+## ☕ Support
+
+Thank you for exploring **Awesome Financial Services & Insurance Software**! 🙏
+
+If you find this curated list helpful:
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** it to customize for your own team or architecture
+- 📣 **Share** it with fellow FinTech, InsurTech, and core-banking engineers
+- ☕ **Buy me a coffee** via the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Open a Pull Request to add or update SaaS platforms or open-source projects. Please keep descriptions factual, include official links, and follow the existing table/list formatting.
+
+---
+
+## ⚠️ Disclaimer
+
+Pricing, valuation, revenue, and star-count figures are compiled from public vendor disclosures, financial filings, and market intelligence estimates for informational purposes only. Always verify current pricing and licensing terms directly with the respective vendor or repository.

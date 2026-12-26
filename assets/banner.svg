@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="320">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a192f" />
+      <stop offset="50%" stop-color="#112240" />
+      <stop offset="100%" stop-color="#0d2538" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00d2ff" />
+      <stop offset="50%" stop-color="#3a7bd5" />
+      <stop offset="100%" stop-color="#00f2fe" />
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00d2ff" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#00d2ff" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38ef7d" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#38ef7d" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e3a5f" stroke-width="0.7" stroke-opacity="0.45" />
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)" />
+  <rect width="1200" height="320" rx="16" fill="url(#grid)" />
+
+  <!-- Animated Background Orbs -->
+  <circle cx="180" cy="80" r="140" fill="url(#orb1)">
+    <animate attributeName="cx" values="180;230;180" dur="10s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="80;110;80" dur="10s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="1020" cy="240" r="160" fill="url(#orb2)">
+    <animate attributeName="cx" values="1020;960;1020" dur="12s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="240;200;240" dur="12s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Subtle Animated Ledger / Payment Flow Lines (Background Layer) -->
+  <g stroke="url(#accentGrad)" stroke-width="1.5" fill="none" opacity="0.25">
+    <path d="M 0 260 Q 300 210 600 250 T 1200 230">
+      <animate attributeName="d" values="M 0 260 Q 300 210 600 250 T 1200 230; M 0 250 Q 300 280 600 230 T 1200 250; M 0 260 Q 300 210 600 250 T 1200 230" dur="8s" repeatCount="indefinite" />
+    </path>
+    <path d="M 0 60 Q 400 100 800 50 T 1200 80">
+      <animate attributeName="d" values="M 0 60 Q 400 100 800 50 T 1200 80; M 0 80 Q 400 40 800 90 T 1200 60; M 0 60 Q 400 100 800 50 T 1200 80" dur="9s" repeatCount="indefinite" />
+    </path>
+  </g>
+
+  <!-- Animated Pulse Nodes (Edges only, away from center text) -->
+  <g fill="#00d2ff" opacity="0.55">
+    <circle cx="95" cy="95" r="4">
+      <animate attributeName="r" values="3;6;3" dur="3s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.4;0.9;0.4" dur="3s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1105" cy="95" r="4">
+      <animate attributeName="r" values="4;7;4" dur="3.5s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.4;0.9;0.4" dur="3.5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="110" cy="235" r="3.5" fill="#38ef7d">
+      <animate attributeName="r" values="3;6;3" dur="4s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1090" cy="235" r="3.5" fill="#38ef7d">
+      <animate attributeName="r" values="3;6;3" dur="4.2s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  <!-- Foreground Text Container (Always on top, never obscured) -->
+  <g transform="translate(600, 140)" text-anchor="middle">
+    <!-- Subtle dark backing for guaranteed legibility -->
+    <rect x="-490" y="-75" width="980" height="165" rx="14" fill="#0a192f" fill-opacity="0.72" stroke="#1e3a5f" stroke-width="1" />
+
+    <!-- Title -->
+    <text x="0" y="-12" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" fill="#ffffff" letter-spacing="0.5">
+      Awesome Financial Services &amp; Insurance Software
+    </text>
+
+    <!-- Accent Divider -->
+    <rect x="-140" y="8" width="280" height="3" rx="1.5" fill="url(#accentGrad)" />
+
+    <!-- Subtitle -->
+    <text x="0" y="42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="500" fill="#a8c7fa">
+      Core Banking • Insurance PAS &amp; Claims • Loan Origination • Programmable Ledgers • ISO 20022
+    </text>
+
+    <!-- Feature Pills -->
+    <g transform="translate(0, 68)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600">
+      <rect x="-255" y="-12" width="120" height="22" rx="11" fill="#112240" stroke="#00d2ff" stroke-width="1" />
+      <text x="-195" y="3" fill="#00d2ff">SaaS Platforms</text>
+
+      <rect x="-120" y="-12" width="115" height="22" rx="11" fill="#112240" stroke="#38ef7d" stroke-width="1" />
+      <text x="-62.5" y="3" fill="#38ef7d">Open Source</text>
+
+      <rect x="10" y="-12" width="115" height="22" rx="11" fill="#112240" stroke="#00d2ff" stroke-width="1" />
+      <text x="67.5" y="3" fill="#00d2ff">Actuarial &amp; Quant</text>
+
+      <rect x="140" y="-12" width="115" height="22" rx="11" fill="#112240" stroke="#38ef7d" stroke-width="1" />
+      <text x="197.5" y="3" fill="#38ef7d">Payment Rails</text>
+    </g>
+  </g>
+</svg>
