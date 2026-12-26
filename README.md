@@ -57,75 +57,75 @@ The sector is **moderately concentrated at the enterprise tier**—dominated by 
 
 ## 💻 Open-Source GitHub Projects
 
-Sorted by GitHub stars (descending). Click any star badge to view its stargazers.
+Sorted by GitHub_Stars (descending). Click any Stars_Badge to view its stargazers.
 
-- **[Odoo Community Edition (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo Community Edition (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Modular open-source business suite adaptable for insurance brokerages, wealth advisors, and financial services firms managing client portfolios, policy renewals, commissions, and double-entry accounting.
 
-- **[Hyperswitch (`juspay/hyperswitch`)](https://github.com/juspay/hyperswitch)** [![GitHub stars](https://img.shields.io/github/stars/juspay/hyperswitch?style=social&color=white)](https://github.com/juspay/hyperswitch/stargazers)  
+- **[Hyperswitch (`juspay/hyperswitch`)](https://github.com/juspay/hyperswitch)** [![GitHub_Stars](https://img.shields.io/github/stars/juspay/hyperswitch?style=social&color=white)](https://github.com/juspay/hyperswitch/stargazers)  
   Modular open-source payment orchestration switch written in Rust providing unified multi-processor checkout, smart routing, vaulting, refunds, and dispute management for financial institutions.
 
-- **[Firefly III (`firefly-iii/firefly-iii`)](https://github.com/firefly-iii/firefly-iii)** [![GitHub stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers)  
+- **[Firefly III (`firefly-iii/firefly-iii`)](https://github.com/firefly-iii/firefly-iii)** [![GitHub_Stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers)  
   Self-hosted open-source personal & small-business financial manager with double-entry bookkeeping, multi-currency accounts, budgets, and automated rule-based transaction categorization.
 
-- **[Temporal (`temporalio/temporal`)](https://github.com/temporalio/temporal)** [![GitHub stars](https://img.shields.io/github/stars/temporalio/temporal?style=social&color=white)](https://github.com/temporalio/temporal/stargazers)  
+- **[Temporal (`temporalio/temporal`)](https://github.com/temporalio/temporal)** [![GitHub_Stars](https://img.shields.io/github/stars/temporalio/temporal?style=social&color=white)](https://github.com/temporalio/temporal/stargazers)  
   Durable execution platform widely used by FinTechs and insurers to orchestrate long-running loan origination workflows, payment sagas, and claims adjudication pipelines.
 
-- **[TigerBeetle (`tigerbeetle/tigerbeetle`)](https://github.com/tigerbeetle/tigerbeetle)** [![GitHub stars](https://img.shields.io/github/stars/tigerbeetle/tigerbeetle?style=social&color=white)](https://github.com/tigerbeetle/tigerbeetle/stargazers)  
+- **[TigerBeetle (`tigerbeetle/tigerbeetle`)](https://github.com/tigerbeetle/tigerbeetle)** [![GitHub_Stars](https://img.shields.io/github/stars/tigerbeetle/tigerbeetle?style=social&color=white)](https://github.com/tigerbeetle/tigerbeetle/stargazers)  
   Mission-critical, strictly serializable open-source distributed financial accounting database written in Zig—engineered as a deterministic, high-throughput core ledger for clearing, settlement, and atomic two-phase transfers.
 
-- **[Documenso (`documenso/documenso`)](https://github.com/documenso/documenso)** [![GitHub stars](https://img.shields.io/github/stars/documenso/documenso?style=social&color=white)](https://github.com/documenso/documenso/stargazers)  
+- **[Documenso (`documenso/documenso`)](https://github.com/documenso/documenso)** [![GitHub_Stars](https://img.shields.io/github/stars/documenso/documenso?style=social&color=white)](https://github.com/documenso/documenso/stargazers)  
   Open-source legally binding e-signature platform powering digital loan agreements, insurance policy bind confirmations, and compliance sign-offs.
 
-- **[Formbricks (`formbricks/formbricks`)](https://github.com/formbricks/formbricks)** [![GitHub stars](https://img.shields.io/github/stars/formbricks/formbricks?style=social&color=white)](https://github.com/formbricks/formbricks/stargazers)  
+- **[Formbricks (`formbricks/formbricks`)](https://github.com/formbricks/formbricks)** [![GitHub_Stars](https://img.shields.io/github/stars/formbricks/formbricks?style=social&color=white)](https://github.com/formbricks/formbricks/stargazers)  
   Open-source conditional intake forms and survey platform powering Blend-style digital loan applications and insurance First Notice of Loss (FNOL) claims portals.
 
-- **[Akaunting (`akaunting/akaunting`)](https://github.com/akaunting/akaunting)** [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
+- **[Akaunting (`akaunting/akaunting`)](https://github.com/akaunting/akaunting)** [![GitHub_Stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
   Free, open-source online accounting software for small businesses and financial advisors featuring invoicing, expense tracking, double-entry accounting, and multi-currency support.
 
-- **[Ghostfolio (`ghostfolio/ghostfolio`)](https://github.com/ghostfolio/ghostfolio)** [![GitHub stars](https://img.shields.io/github/stars/ghostfolio/ghostfolio?style=social&color=white)](https://github.com/ghostfolio/ghostfolio/stargazers)  
+- **[Ghostfolio (`ghostfolio/ghostfolio`)](https://github.com/ghostfolio/ghostfolio)** [![GitHub_Stars](https://img.shields.io/github/stars/ghostfolio/ghostfolio?style=social&color=white)](https://github.com/ghostfolio/ghostfolio/stargazers)  
   Open-source wealth management and portfolio tracking software for stocks, ETFs, and crypto assets with net-worth analytics and asset allocation insights.
 
-- **[QuantLib (`lballabio/QuantLib`)](https://github.com/lballabio/QuantLib)** [![GitHub stars](https://img.shields.io/github/stars/lballabio/QuantLib?style=social&color=white)](https://github.com/lballabio/QuantLib/stargazers)  
+- **[QuantLib (`lballabio/QuantLib`)](https://github.com/lballabio/QuantLib)** [![GitHub_Stars](https://img.shields.io/github/stars/lballabio/QuantLib?style=social&color=white)](https://github.com/lballabio/QuantLib/stargazers)  
   Industry-standard open-source C++ quantitative finance library for fixed-income/loan pricing, yield curves, derivatives valuation, and institutional asset-liability risk.
 
-- **[Kill Bill (`killbill/killbill`)](https://github.com/killbill/killbill)** [![GitHub stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers)  
+- **[Kill Bill (`killbill/killbill`)](https://github.com/killbill/killbill)** [![GitHub_Stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers)  
   Open-source subscription billing and payments platform built in Java, ideal for recurring insurance premium billing, usage-based FinTech fees, and invoicing.
 
-- **[Apache Fineract (`apache/fineract`)](https://github.com/apache/fineract)** [![GitHub stars](https://img.shields.io/github/stars/apache/fineract?style=social&color=white)](https://github.com/apache/fineract/stargazers)  
+- **[Apache Fineract (`apache/fineract`)](https://github.com/apache/fineract)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/fineract?style=social&color=white)](https://github.com/apache/fineract/stargazers)  
   Flagship Apache Foundation open-source Core Banking System written in Java—providing multi-currency savings/deposit accounts, flexible loan origination & amortization schedules, teller management, maker-checker approvals, and double-entry General Ledger accounting.
 
-- **[GoRules ZEN Engine (`gorules/zen`)](https://github.com/gorules/zen)** [![GitHub stars](https://img.shields.io/github/stars/gorules/zen?style=social&color=white)](https://github.com/gorules/zen/stargazers)  
+- **[GoRules ZEN Engine (`gorules/zen`)](https://github.com/gorules/zen)** [![GitHub_Stars](https://img.shields.io/github/stars/gorules/zen?style=social&color=white)](https://github.com/gorules/zen/stargazers)  
   Ultra-fast open-source business rules engine written in Rust empowering banking credit committees and insurance actuaries to author and execute underwriting decision tables, rate tariffs, and eligibility rules in sub-milliseconds.
 
-- **[Formance Ledger (`formancehq/ledger`)](https://github.com/formancehq/ledger)** [![GitHub stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers)  
+- **[Formance Ledger (`formancehq/ledger`)](https://github.com/formancehq/ledger)** [![GitHub_Stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers)  
   Modern, programmable open-source double-entry ledger written in Go featuring the Numscript DSL—serving as an open-source Thought Machine / Mambu ledger alternative for wallets, lending, and payment routing.
 
-- **[OpenGamma Strata (`OpenGamma/Strata`)](https://github.com/OpenGamma/Strata)** [![GitHub stars](https://img.shields.io/github/stars/OpenGamma/Strata?style=social&color=white)](https://github.com/OpenGamma/Strata/stargazers)  
+- **[OpenGamma Strata (`OpenGamma/Strata`)](https://github.com/OpenGamma/Strata)** [![GitHub_Stars](https://img.shields.io/github/stars/OpenGamma/Strata?style=social&color=white)](https://github.com/OpenGamma/Strata/stargazers)  
   Open-source Java analytics and market risk library for fixed-income, interest rate derivatives, and institutional risk management.
 
-- **[OpenSanctions (`opensanctions/opensanctions`)](https://github.com/opensanctions/opensanctions)** [![GitHub stars](https://img.shields.io/github/stars/opensanctions/opensanctions?style=social&color=white)](https://github.com/opensanctions/opensanctions/stargazers)  
+- **[OpenSanctions (`opensanctions/opensanctions`)](https://github.com/opensanctions/opensanctions)** [![GitHub_Stars](https://img.shields.io/github/stars/opensanctions/opensanctions?style=social&color=white)](https://github.com/opensanctions/opensanctions/stargazers)  
   Comprehensive open-source AML/KYC sanctions and Politically Exposed Persons (PEP) intelligence database aggregating global watchlists and corporate registries for customer/policyholder onboarding.
 
-- **[Moov ACH (`moov-io/ach`)](https://github.com/moov-io/ach)** [![GitHub stars](https://img.shields.io/github/stars/moov-io/ach?style=social&color=white)](https://github.com/moov-io/ach/stargazers)  
+- **[Moov ACH (`moov-io/ach`)](https://github.com/moov-io/ach)** [![GitHub_Stars](https://img.shields.io/github/stars/moov-io/ach?style=social&color=white)](https://github.com/moov-io/ach/stargazers)  
   Industry-standard open-source Go library and microservice for reading, writing, and validating NACHA ACH clearing files.
 
-- **[Mifos X (`openMF/web-app`)](https://github.com/openMF/web-app)** [![GitHub stars](https://img.shields.io/github/stars/openMF/web-app?style=social&color=white)](https://github.com/openMF/web-app/stargazers)  
+- **[Mifos X (`openMF/web-app`)](https://github.com/openMF/web-app)** [![GitHub_Stars](https://img.shields.io/github/stars/openMF/web-app?style=social&color=white)](https://github.com/openMF/web-app/stargazers)  
   Comprehensive open-source digital financial services web platform built atop Apache Fineract for banks, credit unions, and microfinance institutions.
 
-- **[Frappe Lending (`frappe/lending`)](https://github.com/frappe/lending)** [![GitHub stars](https://img.shields.io/github/stars/frappe/lending?style=social&color=white)](https://github.com/frappe/lending/stargazers)  
+- **[Frappe Lending (`frappe/lending`)](https://github.com/frappe/lending)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/lending?style=social&color=white)](https://github.com/frappe/lending/stargazers)  
   Full-featured open-source Loan Origination and Loan Management System (nCino/Blend alternative) integrated with ERPNext accounting—covering loan applications, credit underwriting, collateral/security pledges, EMI schedules, and NPA tracking.
 
-- **[Mojaloop (`mojaloop/mojaloop`)](https://github.com/mojaloop/mojaloop)** [![GitHub stars](https://img.shields.io/github/stars/mojaloop/mojaloop?style=social&color=white)](https://github.com/mojaloop/mojaloop/stargazers)  
+- **[Mojaloop (`mojaloop/mojaloop`)](https://github.com/mojaloop/mojaloop)** [![GitHub_Stars](https://img.shields.io/github/stars/mojaloop/mojaloop?style=social&color=white)](https://github.com/mojaloop/mojaloop/stargazers)  
   Linux Foundation open-source reference architecture for interoperable real-time instant payment switches connecting banks, mobile money providers, and FinTechs at national scale.
 
-- **[lifelib (`lifelib-dev/lifelib`)](https://github.com/lifelib-dev/lifelib)** [![GitHub stars](https://img.shields.io/github/stars/lifelib-dev/lifelib?style=social&color=white)](https://github.com/lifelib-dev/lifelib/stargazers)  
+- **[lifelib (`lifelib-dev/lifelib`)](https://github.com/lifelib-dev/lifelib)** [![GitHub_Stars](https://img.shields.io/github/stars/lifelib-dev/lifelib?style=social&color=white)](https://github.com/lifelib-dev/lifelib/stargazers)  
   Leading open-source actuarial modeling library in Python (FIS Prophet / Moody's AXIS alternative) implementing life insurance cash-flow projections, IFRS 17 / Solvency II valuation models, and mortality tables.
 
-- **[Moov ISO 20022 (`moov-io/iso20022`)](https://github.com/moov-io/iso20022)** [![GitHub stars](https://img.shields.io/github/stars/moov-io/iso20022?style=social&color=white)](https://github.com/moov-io/iso20022/stargazers)  
+- **[Moov ISO 20022 (`moov-io/iso20022`)](https://github.com/moov-io/iso20022)** [![GitHub_Stars](https://img.shields.io/github/stars/moov-io/iso20022?style=social&color=white)](https://github.com/moov-io/iso20022/stargazers)  
   Open-source Go library implementing ISO 20022 (`pain.001` / `pacs.008` / `camt.053`) banking and payment messaging standards.
 
-- **[Blnk (`jerry-enebeli/blnk`)](https://github.com/jerry-enebeli/blnk)** [![GitHub stars](https://img.shields.io/github/stars/jerry-enebeli/blnk?style=social&color=white)](https://github.com/jerry-enebeli/blnk/stargazers)  
+- **[Blnk (`jerry-enebeli/blnk`)](https://github.com/jerry-enebeli/blnk)** [![GitHub_Stars](https://img.shields.io/github/stars/jerry-enebeli/blnk?style=social&color=white)](https://github.com/jerry-enebeli/blnk/stargazers)  
   Developer-first open-source financial ledger engine written in Go providing double-entry accounting, multi-currency customer balances, overdraft controls, and automated statement reconciliation.
 
 ---
