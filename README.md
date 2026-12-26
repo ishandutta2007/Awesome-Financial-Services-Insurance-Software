@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[SAP Fioneer](https://sapfioneer.com)**  
-
-  Cloud-native financial services software spun out of SAP delivering core banking, insurance policy/claims management, lending, and regulatory finance solutions on SAP BTP.
-
-
-
-- **[Guidewire (InsuranceSuite & InsuranceNow)](https://guidewire.com)**  
-
-  Global market-leading Property & Casualty (P&C) insurance cloud uniting PolicyCenter, BillingCenter, ClaimCenter, and predictive analytics for insurers worldwide.
-
-
-
-- **[Duck Creek Technologies](https://duckcreek.com)**  
-
-  Cloud-native P&C and general insurance SaaS platform offering low-code Policy, Billing, Claims, Rating, and Distribution management with rapid product launches.
-
-
-
-- **[Temenos (Temenos Core & Digital)](https://temenos.com)**  
-
-  Enterprise banking software platform providing composable retail, corporate, wealth, and Islamic core banking, payments, and AI-driven financial crime mitigation.
-
-
-
-- **[Mambu](https://mambu.com)**  
-
-  SaaS cloud banking and lending engine designed on composable architecture allowing banks, lenders, and FinTechs to configure deposit and loan products via APIs.
-
-
-
-- **[nCino](https://ncino.com)**  
-
-  Cloud banking platform built for commercial, retail, and mortgage loan origination, treasury management onboarding, and automated credit underwriting workflows.
-
-
-
-- **[Thought Machine (Vault Core & Vault Payments)](https://thoughtmachine.net)**  
-
-  Cloud-native core banking and universal payments platform built on Python Smart Contracts enabling institutions to run any retail, commercial, or multi-currency product on a single real-time ledger.
-
-
-
-- **[Fiserv (Finxact, DNA & Premier)](https://fiserv.com)**  
-
-  Global core banking, real-time cloud ledger (Finxact), card processing, and digital banking infrastructure serving thousands of banks and credit unions.
-
-
-
-- **[FIS (Modern Banking Platform & Insurance Risk Suite)](https://fisglobal.com)**  
-
-  Enterprise banking, capital markets, and insurance technology provider delivering cloud-native core processing, treasury, and actuarial Prophet risk modeling.
-
-
-
-- **[Blend](https://blend.com)**  
-
-  Cloud digital banking and consumer lending origination platform streamlining mortgage, home equity, auto loan, and deposit account applications with automated income/asset verification.
+| Platform | Description | Company Size (Revenue / Valuation) | Starting Price | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Fiserv (Finxact, DNA & Premier)](https://fiserv.com)** | Global core banking, real-time cloud ledger (Finxact), card processing, and digital banking infrastructure serving thousands of banks and credit unions. | ~$26B–$30B Market Cap (~$20.8B–$21.2B Annual Revenue) | Enterprise subscription + consumption-based (base platform fee + volume/TPS/positions; typically $100K+/yr) | No public free trial; guided PoC / AWS Marketplace sandbox via sales |
+| **[FIS (Modern Banking Platform & Insurance Risk Suite)](https://fisglobal.com)** | Enterprise banking, capital markets, and insurance technology provider delivering cloud-native core processing, treasury, and actuarial Prophet risk modeling. | ~$12.9B Market Cap (~$10.7B–$13B Annual Revenue) | Enterprise custom contracts (typically $200K–$1M+/yr depending on modules & transaction volume) | No public free trial; tailored enterprise demo & Azure/sales PoC |
+| **[Guidewire (InsuranceSuite & InsuranceNow)](https://guidewire.com)** | Global market-leading Property & Casualty (P&C) insurance cloud uniting PolicyCenter, BillingCenter, ClaimCenter, and predictive analytics for insurers worldwide. | ~$10.8B–$11.0B Market Cap (~$1.5B TTM Revenue) | Enterprise custom-quoted multi-year cloud subscriptions (typically $500K–$1M+/yr + SI fees) | No public free trial; structured enterprise demos & scoped PoC via sales |
+| **[Temenos (Temenos Core & Digital)](https://temenos.com)** | Enterprise banking software platform providing composable retail, corporate, wealth, and Islamic core banking, payments, and AI-driven financial crime mitigation. | ~$5.7B Market Cap (~$1.14B Annual Revenue) | Enterprise custom-quoted modular SaaS (tens of thousands/yr for small modules to $1M+/yr for full core) | No public free trial; customized demo & partner PoC via sales |
+| **[Mambu](https://mambu.com)** | SaaS cloud banking and lending engine designed on composable architecture allowing banks, lenders, and FinTechs to configure deposit and loan products via APIs. | $5.5B Valuation (~$165M Contracted ARR) | Enterprise SaaS yearly subscription scaled by TPS + variable storage/compute fees (typically $50K–$100K+/yr) | No public free trial; sandbox/PoC access via sales request |
+| **[Thought Machine (Vault Core & Vault Payments)](https://thoughtmachine.net)** | Cloud-native core banking and universal payments platform built on Python Smart Contracts enabling institutions to run any retail, commercial, or multi-currency product on a single real-time ledger. | $2.7B Valuation ($100M+ Est. Annual Revenue) | Enterprise multi-year custom contracts scaled by accounts & transactions (typically $500K+/yr) | No public free trial; PoC/sandbox environment via enterprise sales |
+| **[Duck Creek Technologies](https://duckcreek.com)** | Cloud-native P&C and general insurance SaaS platform offering low-code Policy, Billing, Claims, Rating, and Distribution management with rapid product launches. | $2.6B Valuation (Acquired by Vista Equity Partners) | Enterprise SaaS custom quote based on GWP, lines of business & modules (typically $250K+/yr) | No public free trial; guided demo & PoC via sales |
+| **[nCino](https://ncino.com)** | Cloud banking platform built for commercial, retail, and mortgage loan origination, treasury management onboarding, and automated credit underwriting workflows. | ~$1.8B–$1.9B Market Cap (~$634M–$641M TTM Revenue) | Starts around $175/mo for basic modules; full enterprise contracts custom-quoted by assets & modules | No public free trial; customized demo & consultation via sales |
+| **[SAP Fioneer](https://sapfioneer.com)** | Cloud-native financial services software spun out of SAP delivering core banking, insurance policy/claims management, lending, and regulatory finance solutions on SAP BTP. | ~$250M–$500M Est. Annual Revenue (Private JV) | Enterprise custom quote based on modules, AUM/transactions & SAP BTP deployment (typically $100K+/yr) | No public free trial; guided PoC & scoping call via sales |
+| **[Blend](https://blend.com)** | Cloud digital banking and consumer lending origination platform streamlining mortgage, home equity, auto loan, and deposit account applications with automated income/asset verification. | ~$150M–$160M Market Cap (~$130M TTM Revenue) | Enterprise custom quote based on loan volume & modules (typically $50K+/yr) | No public free trial; scheduled demo & PoC via sales |
 
 
 
